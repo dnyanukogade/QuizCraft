@@ -5,6 +5,7 @@ import android.content.res.Configuration
 import android.os.Bundle
 import android.util.Log
 import android.view.MenuItem
+import android.view.View
 import android.widget.Button
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
@@ -19,6 +20,8 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.quizcraft.adapters.QuizAdapter
 import com.example.quizcraft.models.Quiz
 import com.example.quizcraft.R
+import com.facebook.shimmer.Shimmer
+import com.facebook.shimmer.ShimmerFrameLayout
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 import com.google.android.material.navigation.NavigationView
 import com.google.firebase.auth.FirebaseAuth
@@ -30,6 +33,8 @@ class MainActivity : AppCompatActivity() {
     lateinit var adapter: QuizAdapter
     lateinit var recyclerView: RecyclerView
     lateinit var firestore: FirebaseFirestore
+    lateinit var shimmerLayout : ShimmerFrameLayout
+
 
     val quizList: MutableList<Quiz> = mutableListOf()
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -46,6 +51,8 @@ class MainActivity : AppCompatActivity() {
             resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES
 
 
+         shimmerLayout = findViewById<ShimmerFrameLayout>(R.id.shimmerLayout)
+        shimmerLayout.startShimmer()
 
 
 
@@ -89,6 +96,9 @@ class MainActivity : AppCompatActivity() {
                     quizList.clear()
                     quizList.addAll(value.toObjects(Quiz::class.java))
                     adapter.notifyDataSetChanged()
+                    recyclerView.visibility = RecyclerView.VISIBLE
+                    shimmerLayout.stopShimmer()
+                    shimmerLayout.visibility = View.GONE
                   //  Log.d("Data", value.toObjects(Quiz::class.java).toString())
                 }
             }

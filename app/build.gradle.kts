@@ -55,4 +55,5 @@ dependencies {
     implementation(libs.circleimageview)
     implementation("com.google.code.gson:gson:2.13.1")
     implementation ("com.google.firebase:firebase-appcheck-playintegrity:17.0.1")
+    implementation ("com.facebook.shimmer:shimmer:0.5.0")
 }

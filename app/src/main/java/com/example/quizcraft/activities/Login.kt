@@ -99,6 +99,10 @@ class Login : AppCompatActivity() {
 
         bottomSheetDialog.findViewById<MaterialButton>(R.id.btnResetPassword)?.setOnClickListener {
             val email = bottomSheetDialog.findViewById<EditText>(R.id.edtEmailReset)?.text.toString()
+            if (email.isEmpty()){
+                Toast.makeText(this, "Email cannot be empty", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+            }
             firebaseAuth.sendPasswordResetEmail(email)
                 .addOnCompleteListener {
                     if (it.isSuccessful){
