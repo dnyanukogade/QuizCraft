@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "558892236888",
+    "project_id": "quizcraft-6fade",
+    "storage_bucket": "quizcraft-6fade.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558892236888:android:3d3b4a433cef6581b70a2d",
+        "android_client_info": {
+          "package_name": "com.example.quizcraft"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmQoZEicfZiWHrzNs1tKHz9RbaTvPCT7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

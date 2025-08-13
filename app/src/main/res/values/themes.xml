@@ -1,0 +1,64 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.QuizCraft" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <item name="colorPrimary">@color/md_theme_primary_day</item>
+        <item name="colorPrimaryDark">@color/md_theme_primary_dark_day</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary_day</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer_day</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer_day</item>
+        <item name="colorSecondary">@color/md_theme_secondary_day</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary_day</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondaryContainer_day</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondaryContainer_day</item>
+        <item name="colorTertiary">@color/md_theme_tertiary_day</item>
+        <item name="colorOnTertiary">@color/md_theme_onTertiary_day</item>
+        <item name="colorTertiaryContainer">@color/md_theme_tertiaryContainer_day</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_onTertiaryContainer_day</item>
+        <item name="colorError">@color/md_theme_error_day</item>
+        <item name="colorOnError">@color/md_theme_onError_day</item>
+        <item name="colorErrorContainer">@color/md_theme_errorContainer_day</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onErrorContainer_day</item>
+        <item name="android:colorBackground">@color/md_theme_background_day</item>
+        <item name="colorOnBackground">@color/md_theme_onBackground_day</item>
+        <item name="colorSurface">@color/md_theme_surface_day</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface_day</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surfaceVariant_day</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_onSurfaceVariant_day</item>
+        <item name="colorOutline">@color/md_theme_outline_day</item>
+        <item name="colorOutlineVariant">@color/md_theme_outlineVariant_day</item>
+        <item name="colorSurfaceInverse">@color/md_theme_inverseSurface_day</item>
+        <item name="colorOnSurfaceInverse">@color/md_theme_inverseOnSurface_day</item>
+        <item name="colorPrimaryInverse">@color/md_theme_inversePrimary_day</item>
+        <item name="colorPrimaryFixed">@color/md_theme_primaryFixed_day</item>
+        <item name="colorOnPrimaryFixed">@color/md_theme_onPrimaryFixed_day</item>
+        <item name="colorPrimaryFixedDim">@color/md_theme_primaryFixedDim_day</item>
+        <item name="colorOnPrimaryFixedVariant">@color/md_theme_onPrimaryFixedVariant_day</item>
+        <item name="colorSecondaryFixed">@color/md_theme_secondaryFixed_day</item>
+        <item name="colorOnSecondaryFixed">@color/md_theme_onSecondaryFixed_day</item>
+        <item name="colorSecondaryFixedDim">@color/md_theme_secondaryFixedDim_day</item>
+        <item name="colorOnSecondaryFixedVariant">@color/md_theme_onSecondaryFixedVariant_day</item>
+        <item name="colorTertiaryFixed">@color/md_theme_tertiaryFixed_day</item>
+        <item name="colorOnTertiaryFixed">@color/md_theme_onTertiaryFixed_day</item>
+        <item name="colorTertiaryFixedDim">@color/md_theme_tertiaryFixedDim_day</item>
+        <item name="colorOnTertiaryFixedVariant">@color/md_theme_onTertiaryFixedVariant_day</item>
+        <item name="colorSurfaceDim">@color/md_theme_surfaceDim_day</item>
+        <item name="colorSurfaceBright">@color/md_theme_surfaceBright_day</item>
+        <item name="colorSurfaceContainerLowest">@color/md_theme_surfaceContainerLowest_day</item>
+        <item name="colorSurfaceContainerLow">@color/md_theme_surfaceContainerLow_day</item>
+        <item name="colorSurfaceContainer">@color/md_theme_surfaceContainer_day</item>
+        <item name="colorSurfaceContainerHigh">@color/md_theme_surfaceContainerHigh_day</item>
+        <item name="colorSurfaceContainerHighest">@color/md_theme_surfaceContainerHighest_day</item>
+
+
+        <item name="android:windowLightStatusBar">false</item>
+
+
+    </style>
+
+
+    <style name="Theme.QuizCraft" parent="Base.Theme.QuizCraft" />
+
+</resources>
